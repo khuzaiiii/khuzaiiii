@@ -45,5 +45,5 @@ Kemaman, Terengganu, Malaysia
 
 ## 📫 Reach Me
 - Email: zairyahmad16@gmail.com
-- Portfolio: [zynn.myprideproject.com](https://zynn.myprideproject.com)
+- Portfolio: [Click Here](https://khuzaii.my/)
 - TikTok: [@zeryahmadd](https://www.tiktok.com/@zeryahmadd)
